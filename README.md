@@ -1,62 +1,52 @@
-# Plant 🌱 Disease 🐛 Detection 🔎
+# Plant 🌱 Disease Detection 🔎
 
-Plant Disease Detection is an innovative machine learning project that harnesses the power of Convolutional Neural Networks (CNN) and deep learning techniques to identify and classify diseases in plants. The primary objective is to offer farmers and agricultural experts a valuable tool for swift plant health diagnosis, facilitating timely intervention and minimizing the risk of crop loss.
+Plant Disease Detection is an innovative machine learning project that harnesses the power of **Convolutional Neural Networks (CNNs)** and deep learning techniques to identify and classify diseases in plants.  
 
-[**Live Demo**](https://saurabhsinghdhami-plant-disease-detection-main-app-p8d5ks.streamlit.app/)
+The primary objective is to provide farmers and agricultural experts with a **fast, accurate, and accessible tool** for plant health diagnosis, enabling **timely intervention** and reducing the risk of crop loss.
 
-## Project Structure 📂
 
-The project comprises essential components:
+---
 
-- `Plant_Disease_Detection.ipynb`: Jupyter Notebook with the code for model training.
-- `main_app.py`: Streamlit web application for plant disease prediction.
-- `plant_disease_model.h5`: Pre-trained model weights.
-- `requirements.txt`: List of necessary Python packages.
+## Project Overview 📌
 
-## Installation 🚀
+- Built a **CNN-based deep learning model** using TensorFlow & Keras.  
+- Trained on the **PlantVillage dataset** covering **38 different classes** (including healthy plants).  
+- Integrated with a **Streamlit web application** for real-time leaf disease classification.  
+- Helps detect diseases from simple leaf images with **high accuracy**.
 
-To run the project locally, follow these steps:
+---
 
-1. **Clone the repository:**
+## Results & Evaluation 📊
 
-```bash
-git clone https://github.com/SAURABHSINGHDHAMI/Plant-Disease-Detection.git
-```
+- **Test Accuracy:** 99.44%  
+- **Loss:** 0.0246  
+- **Dataset:** PlantVillage (38 classes)  
+- **Model:** Custom CNN (Keras/TensorFlow)  
+- Evaluation performed on **unseen test images**.  
 
-2. Navigate to the project directory:
+---
 
-```bash
-cd Plant-Disease-Detection
-```
+## Key Features ✨
 
-3. **Install the required packages:**
+- Real-time plant disease detection via a simple web interface.  
+- Supports multiple plant disease categories.  
+- Can assist farmers in early detection and treatment.  
+- Lightweight and deployable as a web service.  
 
-```bash
-pip install -r requirements.txt
-```
-
-4. **Run the Streamlit web application:**
-
-```bash
-streamlit run main_app.py
-```
-
-## Usage 🌿
-
-Once the application is running, open your web browser and navigate to [http://localhost:8501](http://localhost:8501). Upload an image of a plant leaf, and the system will predict if it is affected by any disease.
-
-## Model Training 🧠
-
-The model was trained using the `Plant_Disease_Detection.ipynb` notebook. It employs a Convolutional Neural Network architecture to classify plant images into different disease categories. The trained model weights are saved in `plant_disease_model.h5`.
+---
 
 ## Web Application 🌐
 
-The web application (`main_app.py`) empowers users to interact with the trained model. Upload plant images, and the application provides real-time predictions regarding the health of the plant.
+The web application (`main_app.py`) enables users to **upload plant leaf images** and get instant predictions about the plant’s health.  
 
-## Requirements 🛠️
+---
 
-- Keras==2.8.0
-- numpy==1.21.4
-- streamlit==1.18.0
-- opencv-python-headless==4.5.3
-- tensorflow==2.7.0
+## Tech Stack ⚡
+
+- **Python**  
+- **TensorFlow / Keras**  
+- **Streamlit**  
+- **OpenCV**  
+- **NumPy**  
+
+---
